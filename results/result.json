@@ -1,0 +1,17 @@
+{
+ "name": "unsb_maf",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below the independent-pixel reference",
+ "metric": "test NLL (nats / dim, 16 x 16 dequantised)",
+ "value": -1.6299,
+ "chance": 0.0891,
+ "first10_loss": -0.32581,
+ "last10_loss": -1.66051,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:04",
+ "notes": "MAF (Papamakarios et al. 2017): 5 MADE layers (hidden 512, Gaussian conditionals) with order reversal; inputs standardised with the train mean / std (the Jacobian is added back); 4000 steps; seed 777"
+}
